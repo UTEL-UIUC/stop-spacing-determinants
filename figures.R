@@ -427,7 +427,8 @@ ggplot(
     geom_text_repel(
         aes(label = label),
         size = 2, min.segment.length = 0,
-        segment.size = 0.4, max.overlaps = Inf, box.padding = 0.5
+        segment.size = 0.4, max.overlaps = Inf, box.padding = 0.5,
+        seed = 1 # label placement is random; fix it so reruns match
     ) +
     theme_minimal() +
     theme(
