@@ -97,7 +97,7 @@ ggplot(data = as_sample) +
         aes(x = spacing, y = after_stat(density)),
         bins = 50, alpha = 0.6
     ) +
-    facet_wrap(~agency, scales = "free_y", ncol = 4, nrow = 3) +
+    facet_wrap(~agency, scales = "free_y", ncol = 2, nrow = 6) +
     geom_hline(yintercept = 0, linewidth = 0.1) +
     theme_minimal() +
     labs(x = "spacing (m)", y = "") +
