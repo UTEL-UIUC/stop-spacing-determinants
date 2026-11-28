@@ -82,7 +82,7 @@ One row per agency, from NOAA's Comparative Climatic Data (2018): `CL` (clear da
 
 ## License
 
-Code: MIT (see `LICENSE`). Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Code: MIT (see `LICENSE`). Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see `data/LICENSE`).
 
 ## Citation
 
